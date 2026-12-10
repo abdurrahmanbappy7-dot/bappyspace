@@ -20,13 +20,12 @@ npm run preview    # preview the production build locally
 ```
 ├── index.html               # SEO metadata, Open Graph, JSON-LD, fonts
 ├── public/
-│   ├── resume.pdf           # ← replace with your real resume
 │   ├── images/              # ← profile photo, project thumbnails, gallery photos
 │   ├── __forms.html         # static copy of the contact form for Netlify Forms
 │   ├── favicon.svg, og-image.svg, robots.txt
 ├── src/
 │   ├── data/                # ← ALL editable content lives here
-│   │   ├── profile.ts       # name, email, photo, resume, social links, nav
+│   │   ├── profile.ts       # name, email, photo, social links, nav
 │   │   ├── skills.ts        # skill groups (languages, tools, technologies, learning)
 │   │   ├── projects.ts      # project cards
 │   │   ├── experience.ts    # volunteering roles + leadership cards
@@ -52,7 +51,6 @@ npm run preview    # preview the production build locally
 | --- | --- |
 | Profile photo | Put `profile.jpg` in `public/images/`, set `photo: '/images/profile.jpg'` in `src/data/profile.ts` |
 | GitHub / LinkedIn / Facebook | Fill the `href` values in `socials` in `src/data/profile.ts` (empty = shown as "coming soon") |
-| Resume | Replace `` (currently a one-page placeholder) |
 | Skills | Add objects to the groups in `src/data/skills.ts` |
 | Projects | Edit `src/data/projects.ts`; remove `placeholder: true` for real projects; thumbnails in `public/images/projects/` |
 | Experience dates | Fill `period` in `src/data/experience.ts` |
