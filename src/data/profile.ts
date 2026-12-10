@@ -30,13 +30,6 @@ export const profile = {
    * and set the path below. While empty, a styled monogram is shown.
    */
   photo: '/images/profile.jpg',
-
-  /**
-   * Resume: replace /public/resume.pdf with your own PDF (keep the same
-   * file name, or change the path here).
-   */
-  resume: '/resume.pdf',
-  resumeFileName: 'Bappy-Resume.pdf',
 };
 
 /** Leave href empty ('') until the profile exists. */

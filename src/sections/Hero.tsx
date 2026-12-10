@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useMotionTemplate, useMotionValue, useReducedMotion } from 'framer-motion';
-import { ArrowDownRight, FileDown, MapPin, Send } from 'lucide-react';
+import { ArrowDownRight, MapPin, Send } from 'lucide-react';
 import { useEffect, useState, type MouseEvent } from 'react';
 import { profile } from '../data/profile';
 import { ButtonLink } from '../components/ui/Button';
@@ -104,9 +104,6 @@ export function Hero() {
             <ButtonLink href="#projects">
               View Projects
               <ArrowDownRight size={16} className="transition-transform duration-300 group-hover:rotate-[-45deg]" aria-hidden />
-            </ButtonLink>
-            <ButtonLink href={profile.resume} download={profile.resumeFileName} variant="secondary">
-              <FileDown size={16} aria-hidden /> Download Resume
             </ButtonLink>
             <ButtonLink href="#contact" variant="secondary">
               <Send size={15} aria-hidden /> Contact Me

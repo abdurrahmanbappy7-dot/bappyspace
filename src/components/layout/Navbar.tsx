@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { FileDown, Menu, Moon, Sun, X } from 'lucide-react';
+import { Menu, Moon, Sun, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { navLinks, profile } from '../../data/profile';
 import { useActiveSection } from '../../hooks/useActiveSection';
@@ -99,13 +99,6 @@ export function Navbar({ theme, onToggleTheme }: Props) {
                 </motion.span>
               </AnimatePresence>
             </button>
-            <a
-              href={profile.resume}
-              download={profile.resumeFileName}
-              className="hidden items-center gap-2 rounded-xl bg-ink px-4 py-2.5 text-[13px] font-medium text-bg transition hover:-translate-y-0.5 sm:inline-flex"
-            >
-              <FileDown size={15} aria-hidden /> Resume
-            </a>
             <button
               type="button"
               className="grid h-10 w-10 place-items-center rounded-xl border border-line/10 md:hidden"
@@ -146,14 +139,6 @@ export function Navbar({ theme, onToggleTheme }: Props) {
                 </motion.li>
               ))}
             </ul>
-            <a
-              href={profile.resume}
-              download={profile.resumeFileName}
-              onClick={() => setOpen(false)}
-              className="mt-2 flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3.5 text-sm font-medium text-white"
-            >
-              <FileDown size={16} aria-hidden /> Download Resume
-            </a>
           </motion.div>
         )}
       </AnimatePresence>
